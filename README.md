@@ -1,6 +1,6 @@
 # Kaan
 
-Computer science student in Istanbul. I build small tools around data and language models, and I
+Computer Engineering student in Istanbul. I build small tools around data and language models, and I
 care most about one question: does the result hold up when you measure it honestly?
 
 Two rules run through the projects below. The code does the calculations and the model only explains
