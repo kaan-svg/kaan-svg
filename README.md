@@ -26,7 +26,7 @@ same stock in **4 of 80 cases**, and in **1 of 60** with walk-forward parameter 
 
 **[muteahhit-fizibilite](https://github.com/kaan-svg/muteahhit-fizibilite)**: local AI assistant for small construction projects in Alanya.
 An agent on a local 8B model calls a tested feasibility calculator and searches the Turkish zoning
-regulation (RAG). **92 of 100** evaluation runs passed; the weakest case is documented, not hidden.
+regulation (RAG). **94 of 100** evaluation runs passed; the weakest case is documented, not hidden.
 *Python, Ollama, RAG, Gradio*
 
 ## Notes
